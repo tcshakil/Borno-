@@ -1,0 +1,6 @@
+{
+  "name": "BornoKey",
+  "description": "Bangla & English keyboard with Avro-style phonetic typing, National layout, clipboard manager, and an integrated in-keyboard web browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

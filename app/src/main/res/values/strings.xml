@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">BornoKey</string>
+    <string name="ime_service_label">BornoKey (Bangla + Browser)</string>
+    <string name="subtype_bangla_phonetic">Bangla (Avro Phonetic)</string>
+    <string name="subtype_bangla_national">Bangla (Jatiya / Fixed)</string>
+    <string name="subtype_english_qwerty">English (QWERTY)</string>
+
+    <string name="nav_home">Setup &amp; Test</string>
+    <string name="nav_themes">Themes</string>
+    <string name="nav_browser">Bookmarks</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="hero_title">Bangla Typing Meets Instant Browsing</string>
+    <string name="hero_subtitle">Type smoothly in Avro-style Phonetic, Jatiya fixed Bangla, or English — and browse the web right inside your keyboard.</string>
+
+    <string name="setup_card_title">Activate BornoKey in 2 Steps</string>
+    <string name="setup_step_enable_title">1. Enable BornoKey Keyboard</string>
+    <string name="setup_step_enable_desc">Turn on BornoKey in Android Input Method settings.</string>
+    <string name="setup_step_select_title">2. Select as Active Keyboard</string>
+    <string name="setup_step_select_desc">Switch your system keyboard to BornoKey.</string>
+    <string name="setup_status_enabled">Enabled</string>
+    <string name="setup_status_active">Active</string>
+    <string name="btn_open_ime_settings">Open Settings</string>
+    <string name="btn_choose_keyboard">Switch Keyboard</string>
+
+    <string name="playground_title">Live Typing &amp; Browser Sandbox</string>
+    <string name="playground_hint">Tap here to test BornoKey or use the built-in preview keyboard below…</string>
+    <string name="playground_builtin_preview">Interactive Keyboard &amp; Browser Preview</string>
+    <string name="playground_builtin_desc">Try Phonetic Bangla (e.g. ami banglay gan gai), switch to Jatiya layout, or tap Browser right inside the keyboard!</string>
+
+    <string name="themes_title">Keyboard Themes</string>
+    <string name="themes_subtitle">Choose a palette applied live to your system keyboard and toolbar.</string>
+
+    <string name="bookmarks_title">In-Keyboard Browser Bookmarks</string>
+    <string name="bookmarks_subtitle">Quick-access sites inside the keyboard browser bar.</string>
+    <string name="btn_add_bookmark">Add Bookmark</string>
+    <string name="label_bookmark_title">Site Title</string>
+    <string name="label_bookmark_url">Website URL</string>
+
+    <string name="settings_title">Keyboard &amp; Browser Preferences</string>
+    <string name="setting_number_row">Show Number Row</string>
+    <string name="setting_number_row_desc">Display 1–0 / ১–০ keys above the top letter row</string>
+    <string name="setting_haptic">Haptic Key Feedback</string>
+    <string name="setting_haptic_desc">Subtle vibration when tapping keys</string>
+    <string name="setting_key_popup">Key Pop-up Preview</string>
+    <string name="setting_key_popup_desc">Show enlarged letter bubble on key press</string>
+    <string name="setting_phonetic_hints">Show Phonetic Hints</string>
+    <string name="setting_phonetic_hints_desc">Display Bangla character hints on English keys in Phonetic mode</string>
+    <string name="setting_search_engine">Browser Search Engine</string>
+    <string name="setting_browser_height">Expanded Browser Height</string>
+</resources>
